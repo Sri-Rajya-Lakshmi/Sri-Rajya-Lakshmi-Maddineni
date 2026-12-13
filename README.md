@@ -18,5 +18,5 @@ Featured Projects
 
 Reach Out to Me 
 • LinkedIn: [Add your LinkedIn URL]
-• Email: your.email@example.com
+• Email: maddinenisrirajyalakshmi17@gmail.com
 • Coding Practice: LeetCode | HackerRank
